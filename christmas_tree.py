@@ -761,7 +761,7 @@ def main():
     finally:
         sys.stdout.write(RESET + SHOW_CURSOR + ALT_SCREEN_OFF)
         sys.stdout.flush()
-        print("\nMerry Christmas! 聖誕快樂！🎄✨🎆")
+        print("\nMerry Christmas! ！🎄✨🎆")
 
 
 if __name__ == "__main__":
